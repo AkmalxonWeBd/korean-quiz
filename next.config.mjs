@@ -9,8 +9,6 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  reactStrictMode: true,
-  basePath: '/korean-quiz',
 }
 
 export default nextConfig

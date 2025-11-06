@@ -1,33 +1,47 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { GeistSans } from "geist/font/sans"
-import { GeistMono } from "geist/font/mono"
-import { Analytics } from "@vercel/analytics/next"
-import { AuthProvider } from "@/contexts/auth-context"
-import { LanguageProvider } from "../contexts/language-context"
-import { Suspense } from "react"
+import { Inter } from "next/font/google"
 import "./globals.css"
 
+const inter = Inter({ subsets: ["latin"] })
+
 export const metadata: Metadata = {
-  title: "AkmalxonWebD - Korean-Uzbek Quiz",
-  description: "Created with AkmalxonWebD",
-  generator: "AkmalxonWebD",
+  title: "K-Test - Koreys so'zlarini o'rganish",
+  description: "Koreys so'zlarini o'rganish va testlash platformasi",
+    generator: 'v0.dev'
 }
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode
-}>) {
+}) {
   return (
     <html lang="en">
-      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable}`}>
-        <Suspense fallback={null}>
-          <LanguageProvider>
-            <AuthProvider>{children}</AuthProvider>
-          </LanguageProvider>
-        </Suspense>
-        <Analytics />
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              // Browser extension xatolarini handle qilish
+              window.addEventListener('error', function(e) {
+                if (e.filename && e.filename.includes('chrome-extension://')) {
+                  e.preventDefault();
+                  return false;
+                }
+              });
+              
+              window.addEventListener('unhandledrejection', function(e) {
+                if (e.reason && e.reason.stack && e.reason.stack.includes('chrome-extension://')) {
+                  e.preventDefault();
+                  return false;
+                }
+              });
+            `,
+          }}
+        />
+      </head>
+      <body className={inter.className} suppressHydrationWarning={true}>
+        {children}
       </body>
     </html>
   )

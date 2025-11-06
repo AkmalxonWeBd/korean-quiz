@@ -1,0 +1,6 @@
+Flask==3.0.0
+Flask-CORS==4.0.0
+PyJWT==2.8.0
+python-dotenv==1.0.0
+pdfplumber==0.11.0 # Yangi
+pandas==2.2.2 # Yangi

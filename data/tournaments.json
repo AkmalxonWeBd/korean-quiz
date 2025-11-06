@@ -1,0 +1,3569 @@
+[
+  {
+    "id": "5d8b6b61-58d8-43b5-ae75-f05d50f7298c",
+    "name": "Birinchi turnir",
+    "host_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+    "status": "finished",
+    "word_range_start": 100,
+    "word_range_end": 400,
+    "random_selection": true,
+    "random_count": 20,
+    "words_list": [
+      127,
+      341,
+      196,
+      356,
+      203,
+      364,
+      262,
+      230,
+      185,
+      118,
+      113,
+      225,
+      351,
+      171,
+      372,
+      343,
+      349,
+      359,
+      213,
+      391
+    ],
+    "participants": [
+      {
+        "user_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+        "joined_at": "2025-07-23T10:02:15.670083",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 20,
+          "typing_correct": 13,
+          "total_time_ms": 496921,
+          "answers": [
+            {
+              "word_id": 127,
+              "stage": "MCQ",
+              "answer": "Salomlashish, ko’rishish",
+              "is_correct": true,
+              "time_taken_ms": 2787
+            },
+            {
+              "word_id": 341,
+              "stage": "MCQ",
+              "answer": "Mahalla",
+              "is_correct": true,
+              "time_taken_ms": 3201
+            },
+            {
+              "word_id": 196,
+              "stage": "MCQ",
+              "answer": "Doska",
+              "is_correct": true,
+              "time_taken_ms": 3151
+            },
+            {
+              "word_id": 356,
+              "stage": "MCQ",
+              "answer": "Biror bir insonga nisbatan dan (juda qattiq\nxurmat qilganda)",
+              "is_correct": true,
+              "time_taken_ms": 3286
+            },
+            {
+              "word_id": 203,
+              "stage": "MCQ",
+              "answer": "Ham",
+              "is_correct": true,
+              "time_taken_ms": 1892
+            },
+            {
+              "word_id": 364,
+              "stage": "MCQ",
+              "answer": "Oxiri",
+              "is_correct": true,
+              "time_taken_ms": 3966
+            },
+            {
+              "word_id": 262,
+              "stage": "MCQ",
+              "answer": "Gramatika",
+              "is_correct": true,
+              "time_taken_ms": 3892
+            },
+            {
+              "word_id": 230,
+              "stage": "MCQ",
+              "answer": "Ona",
+              "is_correct": true,
+              "time_taken_ms": 2050
+            },
+            {
+              "word_id": 185,
+              "stage": "MCQ",
+              "answer": "Qaychi",
+              "is_correct": true,
+              "time_taken_ms": 3357
+            },
+            {
+              "word_id": 118,
+              "stage": "MCQ",
+              "answer": "Tashish/eltish to’lovi",
+              "is_correct": true,
+              "time_taken_ms": 3506
+            },
+            {
+              "word_id": 113,
+              "stage": "MCQ",
+              "answer": "Kun",
+              "is_correct": true,
+              "time_taken_ms": 7421
+            },
+            {
+              "word_id": 225,
+              "stage": "MCQ",
+              "answer": "Suv",
+              "is_correct": true,
+              "time_taken_ms": 3430
+            },
+            {
+              "word_id": 351,
+              "stage": "MCQ",
+              "answer": "Gazeta chop etish kompaniyasi",
+              "is_correct": true,
+              "time_taken_ms": 6454
+            },
+            {
+              "word_id": 171,
+              "stage": "MCQ",
+              "answer": "Bermoq",
+              "is_correct": true,
+              "time_taken_ms": 3193
+            },
+            {
+              "word_id": 372,
+              "stage": "MCQ",
+              "answer": "Bu joy",
+              "is_correct": true,
+              "time_taken_ms": 3733
+            },
+            {
+              "word_id": 343,
+              "stage": "MCQ",
+              "answer": "Ko’rishib tanishganimdan xursandman\n(xurmat ma’nosida)",
+              "is_correct": true,
+              "time_taken_ms": 7199
+            },
+            {
+              "word_id": 349,
+              "stage": "MCQ",
+              "answer": "Tayyorlanish",
+              "is_correct": true,
+              "time_taken_ms": 11102
+            },
+            {
+              "word_id": 359,
+              "stage": "MCQ",
+              "answer": "Javob bermoq",
+              "is_correct": true,
+              "time_taken_ms": 12972
+            },
+            {
+              "word_id": 213,
+              "stage": "MCQ",
+              "answer": "Lemon",
+              "is_correct": true,
+              "time_taken_ms": 3429
+            },
+            {
+              "word_id": 391,
+              "stage": "MCQ",
+              "answer": "Narsa, buyum",
+              "is_correct": true,
+              "time_taken_ms": 10521
+            },
+            {
+              "word_id": 127,
+              "stage": "TYPING",
+              "answer": "자기소개하다",
+              "is_correct": true,
+              "time_taken_ms": 10855
+            },
+            {
+              "word_id": 341,
+              "stage": "TYPING",
+              "answer": "동내",
+              "is_correct": false,
+              "time_taken_ms": 19827
+            },
+            {
+              "word_id": 196,
+              "stage": "TYPING",
+              "answer": "칠판",
+              "is_correct": true,
+              "time_taken_ms": 20642
+            },
+            {
+              "word_id": 356,
+              "stage": "TYPING",
+              "answer": "때",
+              "is_correct": true,
+              "time_taken_ms": 18053
+            },
+            {
+              "word_id": 203,
+              "stage": "TYPING",
+              "answer": "도",
+              "is_correct": true,
+              "time_taken_ms": 6338
+            },
+            {
+              "word_id": 364,
+              "stage": "TYPING",
+              "answer": "끋",
+              "is_correct": false,
+              "time_taken_ms": 9695
+            },
+            {
+              "word_id": 262,
+              "stage": "TYPING",
+              "answer": "문법",
+              "is_correct": true,
+              "time_taken_ms": 19099
+            },
+            {
+              "word_id": 230,
+              "stage": "TYPING",
+              "answer": "엄마",
+              "is_correct": true,
+              "time_taken_ms": 13339
+            },
+            {
+              "word_id": 185,
+              "stage": "TYPING",
+              "answer": "가위",
+              "is_correct": true,
+              "time_taken_ms": 47183
+            },
+            {
+              "word_id": 118,
+              "stage": "TYPING",
+              "answer": "우님 여금",
+              "is_correct": false,
+              "time_taken_ms": 41600
+            },
+            {
+              "word_id": 113,
+              "stage": "TYPING",
+              "answer": "일",
+              "is_correct": true,
+              "time_taken_ms": 7208
+            },
+            {
+              "word_id": 225,
+              "stage": "TYPING",
+              "answer": "물",
+              "is_correct": true,
+              "time_taken_ms": 8579
+            },
+            {
+              "word_id": 351,
+              "stage": "TYPING",
+              "answer": "신문사",
+              "is_correct": true,
+              "time_taken_ms": 26938
+            },
+            {
+              "word_id": 171,
+              "stage": "TYPING",
+              "answer": "주다",
+              "is_correct": true,
+              "time_taken_ms": 8971
+            },
+            {
+              "word_id": 372,
+              "stage": "TYPING",
+              "answer": "이곳",
+              "is_correct": true,
+              "time_taken_ms": 13761
+            },
+            {
+              "word_id": 343,
+              "stage": "TYPING",
+              "answer": "만나서 반갑습니다",
+              "is_correct": true,
+              "time_taken_ms": 42695
+            },
+            {
+              "word_id": 349,
+              "stage": "TYPING",
+              "answer": "준ㅂㅣ",
+              "is_correct": false,
+              "time_taken_ms": 32007
+            },
+            {
+              "word_id": 359,
+              "stage": "TYPING",
+              "answer": "ㄷ",
+              "is_correct": false,
+              "time_taken_ms": 4028
+            },
+            {
+              "word_id": 213,
+              "stage": "TYPING",
+              "answer": "ㅇ",
+              "is_correct": false,
+              "time_taken_ms": 2422
+            },
+            {
+              "word_id": 391,
+              "stage": "TYPING",
+              "answer": "ㅋ",
+              "is_correct": false,
+              "time_taken_ms": 2869
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "0a615ab4-e4e0-46ab-9344-f467b989668c",
+        "joined_at": "2025-07-23T10:03:48.934213",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 20,
+          "typing_correct": 17,
+          "total_time_ms": 359557,
+          "answers": [
+            {
+              "word_id": 127,
+              "stage": "MCQ",
+              "answer": "Salomlashish, ko’rishish",
+              "is_correct": true,
+              "time_taken_ms": 3270
+            },
+            {
+              "word_id": 341,
+              "stage": "MCQ",
+              "answer": "Mahalla",
+              "is_correct": true,
+              "time_taken_ms": 1916
+            },
+            {
+              "word_id": 196,
+              "stage": "MCQ",
+              "answer": "Doska",
+              "is_correct": true,
+              "time_taken_ms": 3466
+            },
+            {
+              "word_id": 356,
+              "stage": "MCQ",
+              "answer": "Biror bir insonga nisbatan dan (juda qattiq\nxurmat qilganda)",
+              "is_correct": true,
+              "time_taken_ms": 2834
+            },
+            {
+              "word_id": 203,
+              "stage": "MCQ",
+              "answer": "Ham",
+              "is_correct": true,
+              "time_taken_ms": 2167
+            },
+            {
+              "word_id": 364,
+              "stage": "MCQ",
+              "answer": "Oxiri",
+              "is_correct": true,
+              "time_taken_ms": 1855
+            },
+            {
+              "word_id": 262,
+              "stage": "MCQ",
+              "answer": "Gramatika",
+              "is_correct": true,
+              "time_taken_ms": 2731
+            },
+            {
+              "word_id": 230,
+              "stage": "MCQ",
+              "answer": "Ona",
+              "is_correct": true,
+              "time_taken_ms": 1906
+            },
+            {
+              "word_id": 185,
+              "stage": "MCQ",
+              "answer": "Qaychi",
+              "is_correct": true,
+              "time_taken_ms": 2185
+            },
+            {
+              "word_id": 118,
+              "stage": "MCQ",
+              "answer": "Tashish/eltish to’lovi",
+              "is_correct": true,
+              "time_taken_ms": 2417
+            },
+            {
+              "word_id": 113,
+              "stage": "MCQ",
+              "answer": "Kun",
+              "is_correct": true,
+              "time_taken_ms": 2353
+            },
+            {
+              "word_id": 225,
+              "stage": "MCQ",
+              "answer": "Suv",
+              "is_correct": true,
+              "time_taken_ms": 1521
+            },
+            {
+              "word_id": 351,
+              "stage": "MCQ",
+              "answer": "Gazeta chop etish kompaniyasi",
+              "is_correct": true,
+              "time_taken_ms": 2530
+            },
+            {
+              "word_id": 171,
+              "stage": "MCQ",
+              "answer": "Bermoq",
+              "is_correct": true,
+              "time_taken_ms": 1771
+            },
+            {
+              "word_id": 372,
+              "stage": "MCQ",
+              "answer": "Bu joy",
+              "is_correct": true,
+              "time_taken_ms": 2068
+            },
+            {
+              "word_id": 343,
+              "stage": "MCQ",
+              "answer": "Ko’rishib tanishganimdan xursandman\n(xurmat ma’nosida)",
+              "is_correct": true,
+              "time_taken_ms": 1903
+            },
+            {
+              "word_id": 349,
+              "stage": "MCQ",
+              "answer": "Tayyorlanish",
+              "is_correct": true,
+              "time_taken_ms": 2202
+            },
+            {
+              "word_id": 359,
+              "stage": "MCQ",
+              "answer": "Javob bermoq",
+              "is_correct": true,
+              "time_taken_ms": 2261
+            },
+            {
+              "word_id": 213,
+              "stage": "MCQ",
+              "answer": "Lemon",
+              "is_correct": true,
+              "time_taken_ms": 1878
+            },
+            {
+              "word_id": 391,
+              "stage": "MCQ",
+              "answer": "Narsa, buyum",
+              "is_correct": true,
+              "time_taken_ms": 3382
+            },
+            {
+              "word_id": 127,
+              "stage": "TYPING",
+              "answer": "인사",
+              "is_correct": true,
+              "time_taken_ms": 13174
+            },
+            {
+              "word_id": 341,
+              "stage": "TYPING",
+              "answer": "동네",
+              "is_correct": true,
+              "time_taken_ms": 14099
+            },
+            {
+              "word_id": 196,
+              "stage": "TYPING",
+              "answer": "칠반",
+              "is_correct": false,
+              "time_taken_ms": 14039
+            },
+            {
+              "word_id": 356,
+              "stage": "TYPING",
+              "answer": "께",
+              "is_correct": true,
+              "time_taken_ms": 7903
+            },
+            {
+              "word_id": 203,
+              "stage": "TYPING",
+              "answer": "도",
+              "is_correct": true,
+              "time_taken_ms": 7087
+            },
+            {
+              "word_id": 364,
+              "stage": "TYPING",
+              "answer": "끝",
+              "is_correct": true,
+              "time_taken_ms": 9962
+            },
+            {
+              "word_id": 262,
+              "stage": "TYPING",
+              "answer": "문법",
+              "is_correct": true,
+              "time_taken_ms": 13750
+            },
+            {
+              "word_id": 230,
+              "stage": "TYPING",
+              "answer": "엄마",
+              "is_correct": true,
+              "time_taken_ms": 7004
+            },
+            {
+              "word_id": 185,
+              "stage": "TYPING",
+              "answer": "가위",
+              "is_correct": true,
+              "time_taken_ms": 9517
+            },
+            {
+              "word_id": 118,
+              "stage": "TYPING",
+              "answer": "운임요금",
+              "is_correct": false,
+              "time_taken_ms": 39208
+            },
+            {
+              "word_id": 113,
+              "stage": "TYPING",
+              "answer": "일",
+              "is_correct": true,
+              "time_taken_ms": 9182
+            },
+            {
+              "word_id": 225,
+              "stage": "TYPING",
+              "answer": "물",
+              "is_correct": true,
+              "time_taken_ms": 6189
+            },
+            {
+              "word_id": 351,
+              "stage": "TYPING",
+              "answer": "신문사",
+              "is_correct": true,
+              "time_taken_ms": 12007
+            },
+            {
+              "word_id": 171,
+              "stage": "TYPING",
+              "answer": "주다",
+              "is_correct": true,
+              "time_taken_ms": 7569
+            },
+            {
+              "word_id": 372,
+              "stage": "TYPING",
+              "answer": "이곳",
+              "is_correct": true,
+              "time_taken_ms": 8817
+            },
+            {
+              "word_id": 343,
+              "stage": "TYPING",
+              "answer": "만나서반갑습니다",
+              "is_correct": false,
+              "time_taken_ms": 40205
+            },
+            {
+              "word_id": 349,
+              "stage": "TYPING",
+              "answer": "준비",
+              "is_correct": true,
+              "time_taken_ms": 12737
+            },
+            {
+              "word_id": 359,
+              "stage": "TYPING",
+              "answer": "대답하다",
+              "is_correct": true,
+              "time_taken_ms": 20316
+            },
+            {
+              "word_id": 213,
+              "stage": "TYPING",
+              "answer": "레몬",
+              "is_correct": true,
+              "time_taken_ms": 10411
+            },
+            {
+              "word_id": 391,
+              "stage": "TYPING",
+              "answer": "사물",
+              "is_correct": true,
+              "time_taken_ms": 9549
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "422cefcd-9983-40e4-83ed-2188b9c414b5",
+        "joined_at": "2025-07-23T10:03:52.269578",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 20,
+          "typing_correct": 19,
+          "total_time_ms": 298413,
+          "answers": [
+            {
+              "word_id": 127,
+              "stage": "MCQ",
+              "answer": "Salomlashish, ko’rishish",
+              "is_correct": true,
+              "time_taken_ms": 4876
+            },
+            {
+              "word_id": 341,
+              "stage": "MCQ",
+              "answer": "Mahalla",
+              "is_correct": true,
+              "time_taken_ms": 32969
+            },
+            {
+              "word_id": 196,
+              "stage": "MCQ",
+              "answer": "Doska",
+              "is_correct": true,
+              "time_taken_ms": 4853
+            },
+            {
+              "word_id": 356,
+              "stage": "MCQ",
+              "answer": "Biror bir insonga nisbatan dan (juda qattiq\nxurmat qilganda)",
+              "is_correct": true,
+              "time_taken_ms": 3134
+            },
+            {
+              "word_id": 203,
+              "stage": "MCQ",
+              "answer": "Ham",
+              "is_correct": true,
+              "time_taken_ms": 1537
+            },
+            {
+              "word_id": 364,
+              "stage": "MCQ",
+              "answer": "Oxiri",
+              "is_correct": true,
+              "time_taken_ms": 3470
+            },
+            {
+              "word_id": 262,
+              "stage": "MCQ",
+              "answer": "Gramatika",
+              "is_correct": true,
+              "time_taken_ms": 2587
+            },
+            {
+              "word_id": 230,
+              "stage": "MCQ",
+              "answer": "Ona",
+              "is_correct": true,
+              "time_taken_ms": 1999
+            },
+            {
+              "word_id": 185,
+              "stage": "MCQ",
+              "answer": "Qaychi",
+              "is_correct": true,
+              "time_taken_ms": 2839
+            },
+            {
+              "word_id": 118,
+              "stage": "MCQ",
+              "answer": "Tashish/eltish to’lovi",
+              "is_correct": true,
+              "time_taken_ms": 3359
+            },
+            {
+              "word_id": 113,
+              "stage": "MCQ",
+              "answer": "Kun",
+              "is_correct": true,
+              "time_taken_ms": 4283
+            },
+            {
+              "word_id": 225,
+              "stage": "MCQ",
+              "answer": "Suv",
+              "is_correct": true,
+              "time_taken_ms": 4969
+            },
+            {
+              "word_id": 351,
+              "stage": "MCQ",
+              "answer": "Gazeta chop etish kompaniyasi",
+              "is_correct": true,
+              "time_taken_ms": 4799
+            },
+            {
+              "word_id": 171,
+              "stage": "MCQ",
+              "answer": "Bermoq",
+              "is_correct": true,
+              "time_taken_ms": 4483
+            },
+            {
+              "word_id": 372,
+              "stage": "MCQ",
+              "answer": "Bu joy",
+              "is_correct": true,
+              "time_taken_ms": 2797
+            },
+            {
+              "word_id": 343,
+              "stage": "MCQ",
+              "answer": "Ko’rishib tanishganimdan xursandman\n(xurmat ma’nosida)",
+              "is_correct": true,
+              "time_taken_ms": 2636
+            },
+            {
+              "word_id": 349,
+              "stage": "MCQ",
+              "answer": "Tayyorlanish",
+              "is_correct": true,
+              "time_taken_ms": 1759
+            },
+            {
+              "word_id": 359,
+              "stage": "MCQ",
+              "answer": "Javob bermoq",
+              "is_correct": true,
+              "time_taken_ms": 1851
+            },
+            {
+              "word_id": 213,
+              "stage": "MCQ",
+              "answer": "Lemon",
+              "is_correct": true,
+              "time_taken_ms": 1779
+            },
+            {
+              "word_id": 391,
+              "stage": "MCQ",
+              "answer": "Narsa, buyum",
+              "is_correct": true,
+              "time_taken_ms": 7278
+            },
+            {
+              "word_id": 127,
+              "stage": "TYPING",
+              "answer": "인사",
+              "is_correct": true,
+              "time_taken_ms": 10482
+            },
+            {
+              "word_id": 341,
+              "stage": "TYPING",
+              "answer": "동네",
+              "is_correct": true,
+              "time_taken_ms": 6031
+            },
+            {
+              "word_id": 196,
+              "stage": "TYPING",
+              "answer": "칠판",
+              "is_correct": true,
+              "time_taken_ms": 6851
+            },
+            {
+              "word_id": 356,
+              "stage": "TYPING",
+              "answer": "께",
+              "is_correct": true,
+              "time_taken_ms": 16913
+            },
+            {
+              "word_id": 203,
+              "stage": "TYPING",
+              "answer": "도",
+              "is_correct": true,
+              "time_taken_ms": 7114
+            },
+            {
+              "word_id": 364,
+              "stage": "TYPING",
+              "answer": "끋",
+              "is_correct": false,
+              "time_taken_ms": 11016
+            },
+            {
+              "word_id": 262,
+              "stage": "TYPING",
+              "answer": "이름",
+              "is_correct": true,
+              "time_taken_ms": 10516
+            },
+            {
+              "word_id": 230,
+              "stage": "TYPING",
+              "answer": "엄마",
+              "is_correct": true,
+              "time_taken_ms": 6260
+            },
+            {
+              "word_id": 185,
+              "stage": "TYPING",
+              "answer": "가위",
+              "is_correct": true,
+              "time_taken_ms": 5024
+            },
+            {
+              "word_id": 118,
+              "stage": "TYPING",
+              "answer": "운임 요금",
+              "is_correct": true,
+              "time_taken_ms": 16041
+            },
+            {
+              "word_id": 113,
+              "stage": "TYPING",
+              "answer": "일",
+              "is_correct": true,
+              "time_taken_ms": 4629
+            },
+            {
+              "word_id": 225,
+              "stage": "TYPING",
+              "answer": "물",
+              "is_correct": true,
+              "time_taken_ms": 7822
+            },
+            {
+              "word_id": 351,
+              "stage": "TYPING",
+              "answer": "신문사",
+              "is_correct": true,
+              "time_taken_ms": 5044
+            },
+            {
+              "word_id": 171,
+              "stage": "TYPING",
+              "answer": "주다",
+              "is_correct": true,
+              "time_taken_ms": 6485
+            },
+            {
+              "word_id": 372,
+              "stage": "TYPING",
+              "answer": "이곳",
+              "is_correct": true,
+              "time_taken_ms": 9657
+            },
+            {
+              "word_id": 343,
+              "stage": "TYPING",
+              "answer": "만나서 반갑습니다",
+              "is_correct": true,
+              "time_taken_ms": 8665
+            },
+            {
+              "word_id": 349,
+              "stage": "TYPING",
+              "answer": "준비",
+              "is_correct": true,
+              "time_taken_ms": 5289
+            },
+            {
+              "word_id": 359,
+              "stage": "TYPING",
+              "answer": "대답하다",
+              "is_correct": true,
+              "time_taken_ms": 5214
+            },
+            {
+              "word_id": 213,
+              "stage": "TYPING",
+              "answer": "레몬",
+              "is_correct": true,
+              "time_taken_ms": 4991
+            },
+            {
+              "word_id": 391,
+              "stage": "TYPING",
+              "answer": "사물",
+              "is_correct": true,
+              "time_taken_ms": 5857
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "6c1f8e35-78ea-4e94-b43c-1301f307698d",
+        "joined_at": "2025-07-23T10:05:20.320622",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 20,
+          "typing_correct": 16,
+          "total_time_ms": 345443,
+          "answers": [
+            {
+              "word_id": 127,
+              "stage": "MCQ",
+              "answer": "Salomlashish, ko’rishish",
+              "is_correct": true,
+              "time_taken_ms": 3171
+            },
+            {
+              "word_id": 341,
+              "stage": "MCQ",
+              "answer": "Mahalla",
+              "is_correct": true,
+              "time_taken_ms": 1646
+            },
+            {
+              "word_id": 196,
+              "stage": "MCQ",
+              "answer": "Doska",
+              "is_correct": true,
+              "time_taken_ms": 2070
+            },
+            {
+              "word_id": 356,
+              "stage": "MCQ",
+              "answer": "Biror bir insonga nisbatan dan (juda qattiq\nxurmat qilganda)",
+              "is_correct": true,
+              "time_taken_ms": 2418
+            },
+            {
+              "word_id": 203,
+              "stage": "MCQ",
+              "answer": "Ham",
+              "is_correct": true,
+              "time_taken_ms": 1855
+            },
+            {
+              "word_id": 364,
+              "stage": "MCQ",
+              "answer": "Oxiri",
+              "is_correct": true,
+              "time_taken_ms": 1675
+            },
+            {
+              "word_id": 262,
+              "stage": "MCQ",
+              "answer": "Gramatika",
+              "is_correct": true,
+              "time_taken_ms": 1952
+            },
+            {
+              "word_id": 230,
+              "stage": "MCQ",
+              "answer": "Ona",
+              "is_correct": true,
+              "time_taken_ms": 2424
+            },
+            {
+              "word_id": 185,
+              "stage": "MCQ",
+              "answer": "Qaychi",
+              "is_correct": true,
+              "time_taken_ms": 2459
+            },
+            {
+              "word_id": 118,
+              "stage": "MCQ",
+              "answer": "Tashish/eltish to’lovi",
+              "is_correct": true,
+              "time_taken_ms": 1890
+            },
+            {
+              "word_id": 113,
+              "stage": "MCQ",
+              "answer": "Kun",
+              "is_correct": true,
+              "time_taken_ms": 1653
+            },
+            {
+              "word_id": 225,
+              "stage": "MCQ",
+              "answer": "Suv",
+              "is_correct": true,
+              "time_taken_ms": 1502
+            },
+            {
+              "word_id": 351,
+              "stage": "MCQ",
+              "answer": "Gazeta chop etish kompaniyasi",
+              "is_correct": true,
+              "time_taken_ms": 3412
+            },
+            {
+              "word_id": 171,
+              "stage": "MCQ",
+              "answer": "Bermoq",
+              "is_correct": true,
+              "time_taken_ms": 2332
+            },
+            {
+              "word_id": 372,
+              "stage": "MCQ",
+              "answer": "Bu joy",
+              "is_correct": true,
+              "time_taken_ms": 2171
+            },
+            {
+              "word_id": 343,
+              "stage": "MCQ",
+              "answer": "Ko’rishib tanishganimdan xursandman\n(xurmat ma’nosida)",
+              "is_correct": true,
+              "time_taken_ms": 1924
+            },
+            {
+              "word_id": 349,
+              "stage": "MCQ",
+              "answer": "Tayyorlanish",
+              "is_correct": true,
+              "time_taken_ms": 2074
+            },
+            {
+              "word_id": 359,
+              "stage": "MCQ",
+              "answer": "Javob bermoq",
+              "is_correct": true,
+              "time_taken_ms": 3672
+            },
+            {
+              "word_id": 213,
+              "stage": "MCQ",
+              "answer": "Lemon",
+              "is_correct": true,
+              "time_taken_ms": 1495
+            },
+            {
+              "word_id": 391,
+              "stage": "MCQ",
+              "answer": "Narsa, buyum",
+              "is_correct": true,
+              "time_taken_ms": 3081
+            },
+            {
+              "word_id": 127,
+              "stage": "TYPING",
+              "answer": "인사",
+              "is_correct": true,
+              "time_taken_ms": 8281
+            },
+            {
+              "word_id": 341,
+              "stage": "TYPING",
+              "answer": "동네",
+              "is_correct": true,
+              "time_taken_ms": 19954
+            },
+            {
+              "word_id": 196,
+              "stage": "TYPING",
+              "answer": "칠반",
+              "is_correct": false,
+              "time_taken_ms": 17702
+            },
+            {
+              "word_id": 356,
+              "stage": "TYPING",
+              "answer": "께",
+              "is_correct": true,
+              "time_taken_ms": 11768
+            },
+            {
+              "word_id": 203,
+              "stage": "TYPING",
+              "answer": "도",
+              "is_correct": true,
+              "time_taken_ms": 6012
+            },
+            {
+              "word_id": 364,
+              "stage": "TYPING",
+              "answer": "끝",
+              "is_correct": true,
+              "time_taken_ms": 7649
+            },
+            {
+              "word_id": 262,
+              "stage": "TYPING",
+              "answer": "문법",
+              "is_correct": true,
+              "time_taken_ms": 10708
+            },
+            {
+              "word_id": 230,
+              "stage": "TYPING",
+              "answer": "엄마",
+              "is_correct": true,
+              "time_taken_ms": 6360
+            },
+            {
+              "word_id": 185,
+              "stage": "TYPING",
+              "answer": "가위",
+              "is_correct": true,
+              "time_taken_ms": 15876
+            },
+            {
+              "word_id": 118,
+              "stage": "TYPING",
+              "answer": "운음 욕음",
+              "is_correct": false,
+              "time_taken_ms": 21072
+            },
+            {
+              "word_id": 113,
+              "stage": "TYPING",
+              "answer": "일",
+              "is_correct": true,
+              "time_taken_ms": 5115
+            },
+            {
+              "word_id": 225,
+              "stage": "TYPING",
+              "answer": "물",
+              "is_correct": true,
+              "time_taken_ms": 7070
+            },
+            {
+              "word_id": 351,
+              "stage": "TYPING",
+              "answer": "신문5ㅏ",
+              "is_correct": false,
+              "time_taken_ms": 10343
+            },
+            {
+              "word_id": 171,
+              "stage": "TYPING",
+              "answer": "주다",
+              "is_correct": true,
+              "time_taken_ms": 9574
+            },
+            {
+              "word_id": 372,
+              "stage": "TYPING",
+              "answer": "이곳",
+              "is_correct": true,
+              "time_taken_ms": 10457
+            },
+            {
+              "word_id": 343,
+              "stage": "TYPING",
+              "answer": "만나서 반가워요",
+              "is_correct": false,
+              "time_taken_ms": 38620
+            },
+            {
+              "word_id": 349,
+              "stage": "TYPING",
+              "answer": "준비",
+              "is_correct": true,
+              "time_taken_ms": 10029
+            },
+            {
+              "word_id": 359,
+              "stage": "TYPING",
+              "answer": "대답하다",
+              "is_correct": true,
+              "time_taken_ms": 14077
+            },
+            {
+              "word_id": 213,
+              "stage": "TYPING",
+              "answer": "레몬",
+              "is_correct": true,
+              "time_taken_ms": 15488
+            },
+            {
+              "word_id": 391,
+              "stage": "TYPING",
+              "answer": "사물",
+              "is_correct": true,
+              "time_taken_ms": 13440
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "b05cc873-9d2c-4ad8-8c85-f62af129a345",
+        "joined_at": "2025-07-23T10:05:25.628804",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 20,
+          "typing_correct": 19,
+          "total_time_ms": 279251,
+          "answers": [
+            {
+              "word_id": 127,
+              "stage": "MCQ",
+              "answer": "Salomlashish, ko’rishish",
+              "is_correct": true,
+              "time_taken_ms": 19376
+            },
+            {
+              "word_id": 341,
+              "stage": "MCQ",
+              "answer": "Mahalla",
+              "is_correct": true,
+              "time_taken_ms": 6577
+            },
+            {
+              "word_id": 196,
+              "stage": "MCQ",
+              "answer": "Doska",
+              "is_correct": true,
+              "time_taken_ms": 5584
+            },
+            {
+              "word_id": 356,
+              "stage": "MCQ",
+              "answer": "Biror bir insonga nisbatan dan (juda qattiq\nxurmat qilganda)",
+              "is_correct": true,
+              "time_taken_ms": 2504
+            },
+            {
+              "word_id": 203,
+              "stage": "MCQ",
+              "answer": "Ham",
+              "is_correct": true,
+              "time_taken_ms": 1728
+            },
+            {
+              "word_id": 364,
+              "stage": "MCQ",
+              "answer": "Oxiri",
+              "is_correct": true,
+              "time_taken_ms": 2515
+            },
+            {
+              "word_id": 262,
+              "stage": "MCQ",
+              "answer": "Gramatika",
+              "is_correct": true,
+              "time_taken_ms": 3754
+            },
+            {
+              "word_id": 230,
+              "stage": "MCQ",
+              "answer": "Ona",
+              "is_correct": true,
+              "time_taken_ms": 3925
+            },
+            {
+              "word_id": 185,
+              "stage": "MCQ",
+              "answer": "Qaychi",
+              "is_correct": true,
+              "time_taken_ms": 1514
+            },
+            {
+              "word_id": 118,
+              "stage": "MCQ",
+              "answer": "Tashish/eltish to’lovi",
+              "is_correct": true,
+              "time_taken_ms": 1615
+            },
+            {
+              "word_id": 113,
+              "stage": "MCQ",
+              "answer": "Kun",
+              "is_correct": true,
+              "time_taken_ms": 1424
+            },
+            {
+              "word_id": 225,
+              "stage": "MCQ",
+              "answer": "Suv",
+              "is_correct": true,
+              "time_taken_ms": 1868
+            },
+            {
+              "word_id": 351,
+              "stage": "MCQ",
+              "answer": "Gazeta chop etish kompaniyasi",
+              "is_correct": true,
+              "time_taken_ms": 1571
+            },
+            {
+              "word_id": 171,
+              "stage": "MCQ",
+              "answer": "Bermoq",
+              "is_correct": true,
+              "time_taken_ms": 2051
+            },
+            {
+              "word_id": 372,
+              "stage": "MCQ",
+              "answer": "Bu joy",
+              "is_correct": true,
+              "time_taken_ms": 4178
+            },
+            {
+              "word_id": 343,
+              "stage": "MCQ",
+              "answer": "Ko’rishib tanishganimdan xursandman\n(xurmat ma’nosida)",
+              "is_correct": true,
+              "time_taken_ms": 1595
+            },
+            {
+              "word_id": 349,
+              "stage": "MCQ",
+              "answer": "Tayyorlanish",
+              "is_correct": true,
+              "time_taken_ms": 2865
+            },
+            {
+              "word_id": 359,
+              "stage": "MCQ",
+              "answer": "Javob bermoq",
+              "is_correct": true,
+              "time_taken_ms": 2555
+            },
+            {
+              "word_id": 213,
+              "stage": "MCQ",
+              "answer": "Lemon",
+              "is_correct": true,
+              "time_taken_ms": 2259
+            },
+            {
+              "word_id": 391,
+              "stage": "MCQ",
+              "answer": "Narsa, buyum",
+              "is_correct": true,
+              "time_taken_ms": 1785
+            },
+            {
+              "word_id": 127,
+              "stage": "TYPING",
+              "answer": "인사",
+              "is_correct": true,
+              "time_taken_ms": 5754
+            },
+            {
+              "word_id": 341,
+              "stage": "TYPING",
+              "answer": "동네",
+              "is_correct": true,
+              "time_taken_ms": 35745
+            },
+            {
+              "word_id": 196,
+              "stage": "TYPING",
+              "answer": "칠반",
+              "is_correct": false,
+              "time_taken_ms": 9149
+            },
+            {
+              "word_id": 356,
+              "stage": "TYPING",
+              "answer": "께",
+              "is_correct": true,
+              "time_taken_ms": 12143
+            },
+            {
+              "word_id": 203,
+              "stage": "TYPING",
+              "answer": "도",
+              "is_correct": true,
+              "time_taken_ms": 4833
+            },
+            {
+              "word_id": 364,
+              "stage": "TYPING",
+              "answer": "끝",
+              "is_correct": true,
+              "time_taken_ms": 4799
+            },
+            {
+              "word_id": 262,
+              "stage": "TYPING",
+              "answer": "문법",
+              "is_correct": true,
+              "time_taken_ms": 5772
+            },
+            {
+              "word_id": 230,
+              "stage": "TYPING",
+              "answer": "엄마",
+              "is_correct": true,
+              "time_taken_ms": 4979
+            },
+            {
+              "word_id": 185,
+              "stage": "TYPING",
+              "answer": "가위",
+              "is_correct": true,
+              "time_taken_ms": 10492
+            },
+            {
+              "word_id": 118,
+              "stage": "TYPING",
+              "answer": "운임 요금",
+              "is_correct": true,
+              "time_taken_ms": 7591
+            },
+            {
+              "word_id": 113,
+              "stage": "TYPING",
+              "answer": "일",
+              "is_correct": true,
+              "time_taken_ms": 4105
+            },
+            {
+              "word_id": 225,
+              "stage": "TYPING",
+              "answer": "물",
+              "is_correct": true,
+              "time_taken_ms": 4169
+            },
+            {
+              "word_id": 351,
+              "stage": "TYPING",
+              "answer": "신문사",
+              "is_correct": true,
+              "time_taken_ms": 7011
+            },
+            {
+              "word_id": 171,
+              "stage": "TYPING",
+              "answer": "주다",
+              "is_correct": true,
+              "time_taken_ms": 6425
+            },
+            {
+              "word_id": 372,
+              "stage": "TYPING",
+              "answer": "이곳",
+              "is_correct": true,
+              "time_taken_ms": 6163
+            },
+            {
+              "word_id": 343,
+              "stage": "TYPING",
+              "answer": "만나서 반갑습니다",
+              "is_correct": true,
+              "time_taken_ms": 12250
+            },
+            {
+              "word_id": 349,
+              "stage": "TYPING",
+              "answer": "준비",
+              "is_correct": true,
+              "time_taken_ms": 5333
+            },
+            {
+              "word_id": 359,
+              "stage": "TYPING",
+              "answer": "대답하다",
+              "is_correct": true,
+              "time_taken_ms": 8537
+            },
+            {
+              "word_id": 213,
+              "stage": "TYPING",
+              "answer": "레몬",
+              "is_correct": true,
+              "time_taken_ms": 7168
+            },
+            {
+              "word_id": 391,
+              "stage": "TYPING",
+              "answer": "사물",
+              "is_correct": true,
+              "time_taken_ms": 5388
+            }
+          ]
+        }
+      }
+    ],
+    "created_at": "2025-07-23T10:02:15.670060",
+    "started_at": "2025-07-23T10:05:30.592593",
+    "finished_at": "2025-07-23T10:20:39.275160"
+  },
+  {
+    "id": "6fe79840-c621-42b6-8fc6-c2eadc54b8a3",
+    "name": "A",
+    "host_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+    "status": "finished",
+    "word_range_start": 1,
+    "word_range_end": 400,
+    "random_selection": true,
+    "random_count": 10,
+    "words_list": [
+      318,
+      263,
+      132,
+      69,
+      399,
+      110,
+      209,
+      382,
+      319,
+      111
+    ],
+    "participants": [
+      {
+        "user_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+        "joined_at": "2025-07-23T14:05:46.943700",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 10,
+          "typing_correct": 10,
+          "total_time_ms": 197658,
+          "answers": [
+            {
+              "word_id": 318,
+              "stage": "MCQ",
+              "answer": "So’ramoq",
+              "is_correct": true,
+              "time_taken_ms": 3732
+            },
+            {
+              "word_id": 263,
+              "stage": "MCQ",
+              "answer": "Ibora, so’z, ifoda",
+              "is_correct": true,
+              "time_taken_ms": 4028
+            },
+            {
+              "word_id": 132,
+              "stage": "MCQ",
+              "answer": "Yaxshi boring",
+              "is_correct": true,
+              "time_taken_ms": 2206
+            },
+            {
+              "word_id": 69,
+              "stage": "MCQ",
+              "answer": "Mazmun",
+              "is_correct": true,
+              "time_taken_ms": 1676
+            },
+            {
+              "word_id": 399,
+              "stage": "MCQ",
+              "answer": "Gaplashish, suhbatlashish",
+              "is_correct": true,
+              "time_taken_ms": 7982
+            },
+            {
+              "word_id": 110,
+              "stage": "MCQ",
+              "answer": "Seul (Koreya poytaxti)",
+              "is_correct": true,
+              "time_taken_ms": 1880
+            },
+            {
+              "word_id": 209,
+              "stage": "MCQ",
+              "answer": "Kitob",
+              "is_correct": true,
+              "time_taken_ms": 2626
+            },
+            {
+              "word_id": 382,
+              "stage": "MCQ",
+              "answer": "Yoqimtoy",
+              "is_correct": true,
+              "time_taken_ms": 6749
+            },
+            {
+              "word_id": 319,
+              "stage": "MCQ",
+              "answer": "Kelmoq",
+              "is_correct": true,
+              "time_taken_ms": 2091
+            },
+            {
+              "word_id": 111,
+              "stage": "MCQ",
+              "answer": "Gangneung (shahar nomi)",
+              "is_correct": true,
+              "time_taken_ms": 4437
+            },
+            {
+              "word_id": 318,
+              "stage": "TYPING",
+              "answer": "묻다",
+              "is_correct": true,
+              "time_taken_ms": 13568
+            },
+            {
+              "word_id": 263,
+              "stage": "TYPING",
+              "answer": "표현",
+              "is_correct": true,
+              "time_taken_ms": 13950
+            },
+            {
+              "word_id": 132,
+              "stage": "TYPING",
+              "answer": "안녕히 가세요",
+              "is_correct": true,
+              "time_taken_ms": 7382
+            },
+            {
+              "word_id": 69,
+              "stage": "TYPING",
+              "answer": "내용",
+              "is_correct": true,
+              "time_taken_ms": 8088
+            },
+            {
+              "word_id": 399,
+              "stage": "TYPING",
+              "answer": "대화하기",
+              "is_correct": true,
+              "time_taken_ms": 19849
+            },
+            {
+              "word_id": 110,
+              "stage": "TYPING",
+              "answer": "서울",
+              "is_correct": true,
+              "time_taken_ms": 11919
+            },
+            {
+              "word_id": 209,
+              "stage": "TYPING",
+              "answer": "책",
+              "is_correct": true,
+              "time_taken_ms": 21153
+            },
+            {
+              "word_id": 382,
+              "stage": "TYPING",
+              "answer": "귀엽다",
+              "is_correct": true,
+              "time_taken_ms": 12817
+            },
+            {
+              "word_id": 319,
+              "stage": "TYPING",
+              "answer": "오다",
+              "is_correct": true,
+              "time_taken_ms": 9285
+            },
+            {
+              "word_id": 111,
+              "stage": "TYPING",
+              "answer": "강릉",
+              "is_correct": true,
+              "time_taken_ms": 22119
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "0a615ab4-e4e0-46ab-9344-f467b989668c",
+        "joined_at": "2025-07-23T14:06:11.946267",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 10,
+          "typing_correct": 8,
+          "total_time_ms": 230400,
+          "answers": [
+            {
+              "word_id": 318,
+              "stage": "MCQ",
+              "answer": "So’ramoq",
+              "is_correct": true,
+              "time_taken_ms": 3956
+            },
+            {
+              "word_id": 263,
+              "stage": "MCQ",
+              "answer": "Ibora, so’z, ifoda",
+              "is_correct": true,
+              "time_taken_ms": 2682
+            },
+            {
+              "word_id": 132,
+              "stage": "MCQ",
+              "answer": "Yaxshi boring",
+              "is_correct": true,
+              "time_taken_ms": 2980
+            },
+            {
+              "word_id": 69,
+              "stage": "MCQ",
+              "answer": "Mazmun",
+              "is_correct": true,
+              "time_taken_ms": 1953
+            },
+            {
+              "word_id": 399,
+              "stage": "MCQ",
+              "answer": "Gaplashish, suhbatlashish",
+              "is_correct": true,
+              "time_taken_ms": 3650
+            },
+            {
+              "word_id": 110,
+              "stage": "MCQ",
+              "answer": "Seul (Koreya poytaxti)",
+              "is_correct": true,
+              "time_taken_ms": 1868
+            },
+            {
+              "word_id": 209,
+              "stage": "MCQ",
+              "answer": "Kitob",
+              "is_correct": true,
+              "time_taken_ms": 2303
+            },
+            {
+              "word_id": 382,
+              "stage": "MCQ",
+              "answer": "Yoqimtoy",
+              "is_correct": true,
+              "time_taken_ms": 2704
+            },
+            {
+              "word_id": 319,
+              "stage": "MCQ",
+              "answer": "Kelmoq",
+              "is_correct": true,
+              "time_taken_ms": 2137
+            },
+            {
+              "word_id": 111,
+              "stage": "MCQ",
+              "answer": "Gangneung (shahar nomi)",
+              "is_correct": true,
+              "time_taken_ms": 3498
+            },
+            {
+              "word_id": 318,
+              "stage": "TYPING",
+              "answer": "묻다",
+              "is_correct": true,
+              "time_taken_ms": 20171
+            },
+            {
+              "word_id": 263,
+              "stage": "TYPING",
+              "answer": "펴현",
+              "is_correct": false,
+              "time_taken_ms": 13612
+            },
+            {
+              "word_id": 132,
+              "stage": "TYPING",
+              "answer": "안녕히겟요",
+              "is_correct": false,
+              "time_taken_ms": 50245
+            },
+            {
+              "word_id": 69,
+              "stage": "TYPING",
+              "answer": "내용",
+              "is_correct": true,
+              "time_taken_ms": 12128
+            },
+            {
+              "word_id": 399,
+              "stage": "TYPING",
+              "answer": "대화하기",
+              "is_correct": true,
+              "time_taken_ms": 24886
+            },
+            {
+              "word_id": 110,
+              "stage": "TYPING",
+              "answer": "서울",
+              "is_correct": true,
+              "time_taken_ms": 12849
+            },
+            {
+              "word_id": 209,
+              "stage": "TYPING",
+              "answer": "책",
+              "is_correct": true,
+              "time_taken_ms": 7366
+            },
+            {
+              "word_id": 382,
+              "stage": "TYPING",
+              "answer": "귀엽다",
+              "is_correct": true,
+              "time_taken_ms": 22110
+            },
+            {
+              "word_id": 319,
+              "stage": "TYPING",
+              "answer": "오다",
+              "is_correct": true,
+              "time_taken_ms": 6376
+            },
+            {
+              "word_id": 111,
+              "stage": "TYPING",
+              "answer": "강릉",
+              "is_correct": true,
+              "time_taken_ms": 12821
+            }
+          ]
+        }
+      }
+    ],
+    "created_at": "2025-07-23T14:05:46.943657",
+    "started_at": "2025-07-23T14:06:15.889823",
+    "finished_at": "2025-07-23T14:10:14.434316"
+  },
+  {
+    "id": "116b1899-8502-40c7-a789-88bb09c48c6c",
+    "name": "A",
+    "host_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+    "status": "finished",
+    "word_range_start": 1,
+    "word_range_end": 400,
+    "random_selection": true,
+    "random_count": 10,
+    "words_list": [
+      339,
+      243,
+      7,
+      391,
+      222,
+      51,
+      358,
+      262,
+      190,
+      220
+    ],
+    "participants": [
+      {
+        "user_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+        "joined_at": "2025-07-23T14:12:03.978479",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 10,
+          "typing_correct": 8,
+          "total_time_ms": 223958,
+          "answers": [
+            {
+              "word_id": 339,
+              "stage": "MCQ",
+              "answer": "Qiyin",
+              "is_correct": true,
+              "time_taken_ms": 9746
+            },
+            {
+              "word_id": 243,
+              "stage": "MCQ",
+              "answer": "Qiziqarli",
+              "is_correct": true,
+              "time_taken_ms": 4245
+            },
+            {
+              "word_id": 7,
+              "stage": "MCQ",
+              "answer": "Go’sht",
+              "is_correct": true,
+              "time_taken_ms": 1669
+            },
+            {
+              "word_id": 391,
+              "stage": "MCQ",
+              "answer": "Narsa, buyum",
+              "is_correct": true,
+              "time_taken_ms": 7179
+            },
+            {
+              "word_id": 222,
+              "stage": "MCQ",
+              "answer": "Yorug’lik",
+              "is_correct": true,
+              "time_taken_ms": 4562
+            },
+            {
+              "word_id": 51,
+              "stage": "MCQ",
+              "answer": "So’z",
+              "is_correct": true,
+              "time_taken_ms": 4126
+            },
+            {
+              "word_id": 358,
+              "stage": "MCQ",
+              "answer": "Savol so’ramoq",
+              "is_correct": true,
+              "time_taken_ms": 3441
+            },
+            {
+              "word_id": 262,
+              "stage": "MCQ",
+              "answer": "Gramatika",
+              "is_correct": true,
+              "time_taken_ms": 5521
+            },
+            {
+              "word_id": 190,
+              "stage": "MCQ",
+              "answer": "1 Biz 2 Bizning 3 Mening",
+              "is_correct": true,
+              "time_taken_ms": 2484
+            },
+            {
+              "word_id": 220,
+              "stage": "MCQ",
+              "answer": "Kunduzi",
+              "is_correct": true,
+              "time_taken_ms": 3739
+            },
+            {
+              "word_id": 339,
+              "stage": "TYPING",
+              "answer": "이렵다",
+              "is_correct": false,
+              "time_taken_ms": 33379
+            },
+            {
+              "word_id": 243,
+              "stage": "TYPING",
+              "answer": "재미있다",
+              "is_correct": true,
+              "time_taken_ms": 24855
+            },
+            {
+              "word_id": 7,
+              "stage": "TYPING",
+              "answer": "고기",
+              "is_correct": true,
+              "time_taken_ms": 6506
+            },
+            {
+              "word_id": 391,
+              "stage": "TYPING",
+              "answer": "사문",
+              "is_correct": false,
+              "time_taken_ms": 10547
+            },
+            {
+              "word_id": 222,
+              "stage": "TYPING",
+              "answer": "빛.",
+              "is_correct": true,
+              "time_taken_ms": 8887
+            },
+            {
+              "word_id": 51,
+              "stage": "TYPING",
+              "answer": "단어",
+              "is_correct": true,
+              "time_taken_ms": 10851
+            },
+            {
+              "word_id": 358,
+              "stage": "TYPING",
+              "answer": "질문하다",
+              "is_correct": true,
+              "time_taken_ms": 32041
+            },
+            {
+              "word_id": 262,
+              "stage": "TYPING",
+              "answer": "문법",
+              "is_correct": true,
+              "time_taken_ms": 13004
+            },
+            {
+              "word_id": 190,
+              "stage": "TYPING",
+              "answer": "우리",
+              "is_correct": true,
+              "time_taken_ms": 8248
+            },
+            {
+              "word_id": 220,
+              "stage": "TYPING",
+              "answer": "낮",
+              "is_correct": true,
+              "time_taken_ms": 8795
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "0a615ab4-e4e0-46ab-9344-f467b989668c",
+        "joined_at": "2025-07-23T14:12:11.278278",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 10,
+          "typing_correct": 8,
+          "total_time_ms": 162516,
+          "answers": [
+            {
+              "word_id": 339,
+              "stage": "MCQ",
+              "answer": "Qiyin",
+              "is_correct": true,
+              "time_taken_ms": 3155
+            },
+            {
+              "word_id": 243,
+              "stage": "MCQ",
+              "answer": "Qiziqarli",
+              "is_correct": true,
+              "time_taken_ms": 2431
+            },
+            {
+              "word_id": 7,
+              "stage": "MCQ",
+              "answer": "Go’sht",
+              "is_correct": true,
+              "time_taken_ms": 1970
+            },
+            {
+              "word_id": 391,
+              "stage": "MCQ",
+              "answer": "Narsa, buyum",
+              "is_correct": true,
+              "time_taken_ms": 1869
+            },
+            {
+              "word_id": 222,
+              "stage": "MCQ",
+              "answer": "Yorug’lik",
+              "is_correct": true,
+              "time_taken_ms": 4580
+            },
+            {
+              "word_id": 51,
+              "stage": "MCQ",
+              "answer": "So’z",
+              "is_correct": true,
+              "time_taken_ms": 1988
+            },
+            {
+              "word_id": 358,
+              "stage": "MCQ",
+              "answer": "Savol so’ramoq",
+              "is_correct": true,
+              "time_taken_ms": 4737
+            },
+            {
+              "word_id": 262,
+              "stage": "MCQ",
+              "answer": "Gramatika",
+              "is_correct": true,
+              "time_taken_ms": 2342
+            },
+            {
+              "word_id": 190,
+              "stage": "MCQ",
+              "answer": "1 Biz 2 Bizning 3 Mening",
+              "is_correct": true,
+              "time_taken_ms": 2802
+            },
+            {
+              "word_id": 220,
+              "stage": "MCQ",
+              "answer": "Kunduzi",
+              "is_correct": true,
+              "time_taken_ms": 2051
+            },
+            {
+              "word_id": 339,
+              "stage": "TYPING",
+              "answer": "어렵다",
+              "is_correct": true,
+              "time_taken_ms": 13323
+            },
+            {
+              "word_id": 243,
+              "stage": "TYPING",
+              "answer": "재미있아",
+              "is_correct": false,
+              "time_taken_ms": 27125
+            },
+            {
+              "word_id": 7,
+              "stage": "TYPING",
+              "answer": "고기",
+              "is_correct": true,
+              "time_taken_ms": 9631
+            },
+            {
+              "word_id": 391,
+              "stage": "TYPING",
+              "answer": "사물",
+              "is_correct": true,
+              "time_taken_ms": 12436
+            },
+            {
+              "word_id": 222,
+              "stage": "TYPING",
+              "answer": "빛",
+              "is_correct": true,
+              "time_taken_ms": 6375
+            },
+            {
+              "word_id": 51,
+              "stage": "TYPING",
+              "answer": "단어",
+              "is_correct": true,
+              "time_taken_ms": 8835
+            },
+            {
+              "word_id": 358,
+              "stage": "TYPING",
+              "answer": "질문하다",
+              "is_correct": true,
+              "time_taken_ms": 15194
+            },
+            {
+              "word_id": 262,
+              "stage": "TYPING",
+              "answer": "문법",
+              "is_correct": true,
+              "time_taken_ms": 7540
+            },
+            {
+              "word_id": 190,
+              "stage": "TYPING",
+              "answer": "우리",
+              "is_correct": true,
+              "time_taken_ms": 7053
+            },
+            {
+              "word_id": 220,
+              "stage": "TYPING",
+              "answer": "낯",
+              "is_correct": false,
+              "time_taken_ms": 6939
+            }
+          ]
+        }
+      }
+    ],
+    "created_at": "2025-07-23T14:12:03.978451",
+    "started_at": "2025-07-23T14:12:14.394891",
+    "finished_at": "2025-07-23T14:16:07.167314"
+  },
+  {
+    "id": "2a281695-2e49-4305-acb8-debe5801d57e",
+    "name": "A",
+    "host_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+    "status": "finished",
+    "word_range_start": 1,
+    "word_range_end": 400,
+    "random_selection": true,
+    "random_count": 20,
+    "words_list": [
+      232,
+      181,
+      368,
+      76,
+      148,
+      7,
+      222,
+      331,
+      261,
+      362,
+      3,
+      19,
+      303,
+      288,
+      346,
+      326,
+      230,
+      265,
+      336,
+      63
+    ],
+    "participants": [
+      {
+        "user_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+        "joined_at": "2025-07-23T14:17:31.550114",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 19,
+          "typing_correct": 20,
+          "total_time_ms": 307478,
+          "answers": [
+            {
+              "word_id": 232,
+              "stage": "MCQ",
+              "answer": "Guruch",
+              "is_correct": false,
+              "time_taken_ms": 2440
+            },
+            {
+              "word_id": 181,
+              "stage": "MCQ",
+              "answer": "Miyya",
+              "is_correct": true,
+              "time_taken_ms": 5413
+            },
+            {
+              "word_id": 368,
+              "stage": "MCQ",
+              "answer": "O’zini tekshirish / baholash",
+              "is_correct": true,
+              "time_taken_ms": 5545
+            },
+            {
+              "word_id": 76,
+              "stage": "MCQ",
+              "answer": "O’rganmoq",
+              "is_correct": true,
+              "time_taken_ms": 3502
+            },
+            {
+              "word_id": 148,
+              "stage": "MCQ",
+              "answer": "Dada",
+              "is_correct": true,
+              "time_taken_ms": 1545
+            },
+            {
+              "word_id": 7,
+              "stage": "MCQ",
+              "answer": "Go’sht",
+              "is_correct": true,
+              "time_taken_ms": 2023
+            },
+            {
+              "word_id": 222,
+              "stage": "MCQ",
+              "answer": "Yorug’lik",
+              "is_correct": true,
+              "time_taken_ms": 2283
+            },
+            {
+              "word_id": 331,
+              "stage": "MCQ",
+              "answer": "Ovqat, taom",
+              "is_correct": true,
+              "time_taken_ms": 2461
+            },
+            {
+              "word_id": 261,
+              "stage": "MCQ",
+              "answer": "Millat",
+              "is_correct": true,
+              "time_taken_ms": 3751
+            },
+            {
+              "word_id": 362,
+              "stage": "MCQ",
+              "answer": "1 Bo’lishmoq, baham ko’rmoq 2 Bo’linmoq,\najramoq",
+              "is_correct": true,
+              "time_taken_ms": 4193
+            },
+            {
+              "word_id": 3,
+              "stage": "MCQ",
+              "answer": "Yosh uka",
+              "is_correct": true,
+              "time_taken_ms": 2674
+            },
+            {
+              "word_id": 19,
+              "stage": "MCQ",
+              "answer": "Xarita",
+              "is_correct": true,
+              "time_taken_ms": 2053
+            },
+            {
+              "word_id": 303,
+              "stage": "MCQ",
+              "answer": "Kompaniya ishchisi, xodim",
+              "is_correct": true,
+              "time_taken_ms": 3145
+            },
+            {
+              "word_id": 288,
+              "stage": "MCQ",
+              "answer": "Topmoq",
+              "is_correct": true,
+              "time_taken_ms": 4744
+            },
+            {
+              "word_id": 346,
+              "stage": "MCQ",
+              "answer": "Yo’q",
+              "is_correct": true,
+              "time_taken_ms": 2782
+            },
+            {
+              "word_id": 326,
+              "stage": "MCQ",
+              "answer": "Bank",
+              "is_correct": true,
+              "time_taken_ms": 3359
+            },
+            {
+              "word_id": 230,
+              "stage": "MCQ",
+              "answer": "Ona",
+              "is_correct": true,
+              "time_taken_ms": 1920
+            },
+            {
+              "word_id": 265,
+              "stage": "MCQ",
+              "answer": "Gapirish",
+              "is_correct": true,
+              "time_taken_ms": 3589
+            },
+            {
+              "word_id": 336,
+              "stage": "MCQ",
+              "answer": "Oson",
+              "is_correct": true,
+              "time_taken_ms": 5036
+            },
+            {
+              "word_id": 63,
+              "stage": "MCQ",
+              "answer": "Matn, tekst",
+              "is_correct": true,
+              "time_taken_ms": 2339
+            },
+            {
+              "word_id": 232,
+              "stage": "TYPING",
+              "answer": "밥.",
+              "is_correct": true,
+              "time_taken_ms": 6488
+            },
+            {
+              "word_id": 181,
+              "stage": "TYPING",
+              "answer": "두뉘",
+              "is_correct": true,
+              "time_taken_ms": 13870
+            },
+            {
+              "word_id": 368,
+              "stage": "TYPING",
+              "answer": "자기 평가",
+              "is_correct": true,
+              "time_taken_ms": 6488
+            },
+            {
+              "word_id": 76,
+              "stage": "TYPING",
+              "answer": "알아보다",
+              "is_correct": true,
+              "time_taken_ms": 8484
+            },
+            {
+              "word_id": 148,
+              "stage": "TYPING",
+              "answer": "아빠",
+              "is_correct": true,
+              "time_taken_ms": 14480
+            },
+            {
+              "word_id": 7,
+              "stage": "TYPING",
+              "answer": "고기",
+              "is_correct": true,
+              "time_taken_ms": 7825
+            },
+            {
+              "word_id": 222,
+              "stage": "TYPING",
+              "answer": "빛",
+              "is_correct": true,
+              "time_taken_ms": 6239
+            },
+            {
+              "word_id": 331,
+              "stage": "TYPING",
+              "answer": "음식",
+              "is_correct": true,
+              "time_taken_ms": 10385
+            },
+            {
+              "word_id": 261,
+              "stage": "TYPING",
+              "answer": "국적",
+              "is_correct": true,
+              "time_taken_ms": 12926
+            },
+            {
+              "word_id": 362,
+              "stage": "TYPING",
+              "answer": "아우",
+              "is_correct": true,
+              "time_taken_ms": 11929
+            },
+            {
+              "word_id": 3,
+              "stage": "TYPING",
+              "answer": "오이",
+              "is_correct": true,
+              "time_taken_ms": 8226
+            },
+            {
+              "word_id": 19,
+              "stage": "TYPING",
+              "answer": "지도",
+              "is_correct": true,
+              "time_taken_ms": 11153
+            },
+            {
+              "word_id": 303,
+              "stage": "TYPING",
+              "answer": "회사원",
+              "is_correct": true,
+              "time_taken_ms": 7252
+            },
+            {
+              "word_id": 288,
+              "stage": "TYPING",
+              "answer": "찾다",
+              "is_correct": true,
+              "time_taken_ms": 9085
+            },
+            {
+              "word_id": 346,
+              "stage": "TYPING",
+              "answer": "아니요",
+              "is_correct": true,
+              "time_taken_ms": 15649
+            },
+            {
+              "word_id": 326,
+              "stage": "TYPING",
+              "answer": "은행",
+              "is_correct": true,
+              "time_taken_ms": 6833
+            },
+            {
+              "word_id": 230,
+              "stage": "TYPING",
+              "answer": "엄마",
+              "is_correct": true,
+              "time_taken_ms": 9334
+            },
+            {
+              "word_id": 265,
+              "stage": "TYPING",
+              "answer": "말하기",
+              "is_correct": true,
+              "time_taken_ms": 6978
+            },
+            {
+              "word_id": 336,
+              "stage": "TYPING",
+              "answer": "라디오",
+              "is_correct": true,
+              "time_taken_ms": 22507
+            },
+            {
+              "word_id": 63,
+              "stage": "TYPING",
+              "answer": "글",
+              "is_correct": true,
+              "time_taken_ms": 6294
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "0a615ab4-e4e0-46ab-9344-f467b989668c",
+        "joined_at": "2025-07-23T14:17:45.824788",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 20,
+          "typing_correct": 16,
+          "total_time_ms": 296538,
+          "answers": [
+            {
+              "word_id": 232,
+              "stage": "MCQ",
+              "answer": "Qaynatilgan guruch",
+              "is_correct": true,
+              "time_taken_ms": 3653
+            },
+            {
+              "word_id": 181,
+              "stage": "MCQ",
+              "answer": "Miyya",
+              "is_correct": true,
+              "time_taken_ms": 2117
+            },
+            {
+              "word_id": 368,
+              "stage": "MCQ",
+              "answer": "O’zini tekshirish / baholash",
+              "is_correct": true,
+              "time_taken_ms": 3100
+            },
+            {
+              "word_id": 76,
+              "stage": "MCQ",
+              "answer": "O’rganmoq",
+              "is_correct": true,
+              "time_taken_ms": 4664
+            },
+            {
+              "word_id": 148,
+              "stage": "MCQ",
+              "answer": "Dada",
+              "is_correct": true,
+              "time_taken_ms": 2469
+            },
+            {
+              "word_id": 7,
+              "stage": "MCQ",
+              "answer": "Go’sht",
+              "is_correct": true,
+              "time_taken_ms": 2199
+            },
+            {
+              "word_id": 222,
+              "stage": "MCQ",
+              "answer": "Yorug’lik",
+              "is_correct": true,
+              "time_taken_ms": 3170
+            },
+            {
+              "word_id": 331,
+              "stage": "MCQ",
+              "answer": "Ovqat, taom",
+              "is_correct": true,
+              "time_taken_ms": 1868
+            },
+            {
+              "word_id": 261,
+              "stage": "MCQ",
+              "answer": "Millat",
+              "is_correct": true,
+              "time_taken_ms": 1967
+            },
+            {
+              "word_id": 362,
+              "stage": "MCQ",
+              "answer": "1 Bo’lishmoq, baham ko’rmoq 2 Bo’linmoq,\najramoq",
+              "is_correct": true,
+              "time_taken_ms": 3451
+            },
+            {
+              "word_id": 3,
+              "stage": "MCQ",
+              "answer": "Yosh uka",
+              "is_correct": true,
+              "time_taken_ms": 2432
+            },
+            {
+              "word_id": 19,
+              "stage": "MCQ",
+              "answer": "Xarita",
+              "is_correct": true,
+              "time_taken_ms": 2567
+            },
+            {
+              "word_id": 303,
+              "stage": "MCQ",
+              "answer": "Kompaniya ishchisi, xodim",
+              "is_correct": true,
+              "time_taken_ms": 2554
+            },
+            {
+              "word_id": 288,
+              "stage": "MCQ",
+              "answer": "Topmoq",
+              "is_correct": true,
+              "time_taken_ms": 2731
+            },
+            {
+              "word_id": 346,
+              "stage": "MCQ",
+              "answer": "Yo’q",
+              "is_correct": true,
+              "time_taken_ms": 1908
+            },
+            {
+              "word_id": 326,
+              "stage": "MCQ",
+              "answer": "Bank",
+              "is_correct": true,
+              "time_taken_ms": 1902
+            },
+            {
+              "word_id": 230,
+              "stage": "MCQ",
+              "answer": "Ona",
+              "is_correct": true,
+              "time_taken_ms": 1623
+            },
+            {
+              "word_id": 265,
+              "stage": "MCQ",
+              "answer": "Gapirish",
+              "is_correct": true,
+              "time_taken_ms": 2933
+            },
+            {
+              "word_id": 336,
+              "stage": "MCQ",
+              "answer": "Oson",
+              "is_correct": true,
+              "time_taken_ms": 2149
+            },
+            {
+              "word_id": 63,
+              "stage": "MCQ",
+              "answer": "Matn, tekst",
+              "is_correct": true,
+              "time_taken_ms": 5496
+            },
+            {
+              "word_id": 232,
+              "stage": "TYPING",
+              "answer": "밥",
+              "is_correct": true,
+              "time_taken_ms": 5875
+            },
+            {
+              "word_id": 181,
+              "stage": "TYPING",
+              "answer": "두뉘",
+              "is_correct": true,
+              "time_taken_ms": 6610
+            },
+            {
+              "word_id": 368,
+              "stage": "TYPING",
+              "answer": "자기병가",
+              "is_correct": false,
+              "time_taken_ms": 27306
+            },
+            {
+              "word_id": 76,
+              "stage": "TYPING",
+              "answer": "알아보다",
+              "is_correct": true,
+              "time_taken_ms": 23537
+            },
+            {
+              "word_id": 148,
+              "stage": "TYPING",
+              "answer": "아빠",
+              "is_correct": true,
+              "time_taken_ms": 7238
+            },
+            {
+              "word_id": 7,
+              "stage": "TYPING",
+              "answer": "고기",
+              "is_correct": true,
+              "time_taken_ms": 5674
+            },
+            {
+              "word_id": 222,
+              "stage": "TYPING",
+              "answer": "짗",
+              "is_correct": false,
+              "time_taken_ms": 6655
+            },
+            {
+              "word_id": 331,
+              "stage": "TYPING",
+              "answer": "음식",
+              "is_correct": true,
+              "time_taken_ms": 8020
+            },
+            {
+              "word_id": 261,
+              "stage": "TYPING",
+              "answer": "국적",
+              "is_correct": true,
+              "time_taken_ms": 10821
+            },
+            {
+              "word_id": 362,
+              "stage": "TYPING",
+              "answer": "니누다",
+              "is_correct": false,
+              "time_taken_ms": 12059
+            },
+            {
+              "word_id": 3,
+              "stage": "TYPING",
+              "answer": "아우",
+              "is_correct": true,
+              "time_taken_ms": 6091
+            },
+            {
+              "word_id": 19,
+              "stage": "TYPING",
+              "answer": "지도",
+              "is_correct": true,
+              "time_taken_ms": 6321
+            },
+            {
+              "word_id": 303,
+              "stage": "TYPING",
+              "answer": "회사완",
+              "is_correct": false,
+              "time_taken_ms": 14550
+            },
+            {
+              "word_id": 288,
+              "stage": "TYPING",
+              "answer": "찾다",
+              "is_correct": true,
+              "time_taken_ms": 6855
+            },
+            {
+              "word_id": 346,
+              "stage": "TYPING",
+              "answer": "아니요",
+              "is_correct": true,
+              "time_taken_ms": 9444
+            },
+            {
+              "word_id": 326,
+              "stage": "TYPING",
+              "answer": "은행",
+              "is_correct": true,
+              "time_taken_ms": 15914
+            },
+            {
+              "word_id": 230,
+              "stage": "TYPING",
+              "answer": "엄마",
+              "is_correct": true,
+              "time_taken_ms": 5958
+            },
+            {
+              "word_id": 265,
+              "stage": "TYPING",
+              "answer": "말하기",
+              "is_correct": true,
+              "time_taken_ms": 8416
+            },
+            {
+              "word_id": 336,
+              "stage": "TYPING",
+              "answer": "쉽다",
+              "is_correct": true,
+              "time_taken_ms": 8685
+            },
+            {
+              "word_id": 63,
+              "stage": "TYPING",
+              "answer": "글",
+              "is_correct": true,
+              "time_taken_ms": 5340
+            }
+          ]
+        }
+      }
+    ],
+    "created_at": "2025-07-23T14:17:31.550089",
+    "started_at": "2025-07-23T14:17:47.507058",
+    "finished_at": "2025-07-23T14:23:02.795656"
+  },
+  {
+    "id": "ad392e16-293b-4307-9271-302ac5957460",
+    "name": "학생들",
+    "host_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+    "status": "finished",
+    "word_range_start": 1,
+    "word_range_end": 400,
+    "random_selection": true,
+    "random_count": 10,
+    "words_list": [
+      163,
+      53,
+      15,
+      197,
+      135,
+      274,
+      29,
+      142,
+      229,
+      17
+    ],
+    "participants": [
+      {
+        "user_id": "b38242ad-7997-45f8-864b-8902e5441ba3",
+        "joined_at": "2025-07-27T11:34:32.032954",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 10,
+          "typing_correct": 10,
+          "total_time_ms": 121033,
+          "answers": [
+            {
+              "word_id": 163,
+              "stage": "MCQ",
+              "answer": "Chiroyli",
+              "is_correct": true,
+              "time_taken_ms": 1716
+            },
+            {
+              "word_id": 53,
+              "stage": "MCQ",
+              "answer": "Ulamoq, birlashtirmoq",
+              "is_correct": true,
+              "time_taken_ms": 1439
+            },
+            {
+              "word_id": 15,
+              "stage": "MCQ",
+              "answer": "Shim",
+              "is_correct": true,
+              "time_taken_ms": 1915
+            },
+            {
+              "word_id": 197,
+              "stage": "MCQ",
+              "answer": "Parta",
+              "is_correct": true,
+              "time_taken_ms": 2296
+            },
+            {
+              "word_id": 135,
+              "stage": "MCQ",
+              "answer": "Bu yer",
+              "is_correct": true,
+              "time_taken_ms": 2748
+            },
+            {
+              "word_id": 274,
+              "stage": "MCQ",
+              "answer": "Haqida",
+              "is_correct": true,
+              "time_taken_ms": 2253
+            },
+            {
+              "word_id": 29,
+              "stage": "MCQ",
+              "answer": "Nima",
+              "is_correct": true,
+              "time_taken_ms": 1708
+            },
+            {
+              "word_id": 142,
+              "stage": "MCQ",
+              "answer": "Fil",
+              "is_correct": true,
+              "time_taken_ms": 3952
+            },
+            {
+              "word_id": 229,
+              "stage": "MCQ",
+              "answer": "Erkak",
+              "is_correct": true,
+              "time_taken_ms": 2137
+            },
+            {
+              "word_id": 17,
+              "stage": "MCQ",
+              "answer": "Chaqaloq (1-3 yoshli atrofida)",
+              "is_correct": true,
+              "time_taken_ms": 4927
+            },
+            {
+              "word_id": 163,
+              "stage": "TYPING",
+              "answer": "예쁘다",
+              "is_correct": true,
+              "time_taken_ms": 8582
+            },
+            {
+              "word_id": 53,
+              "stage": "TYPING",
+              "answer": "연결하다",
+              "is_correct": true,
+              "time_taken_ms": 7035
+            },
+            {
+              "word_id": 15,
+              "stage": "TYPING",
+              "answer": "바지",
+              "is_correct": true,
+              "time_taken_ms": 7465
+            },
+            {
+              "word_id": 197,
+              "stage": "TYPING",
+              "answer": "책상",
+              "is_correct": true,
+              "time_taken_ms": 6676
+            },
+            {
+              "word_id": 135,
+              "stage": "TYPING",
+              "answer": "여기",
+              "is_correct": true,
+              "time_taken_ms": 6558
+            },
+            {
+              "word_id": 274,
+              "stage": "TYPING",
+              "answer": "에 대한",
+              "is_correct": true,
+              "time_taken_ms": 9471
+            },
+            {
+              "word_id": 29,
+              "stage": "TYPING",
+              "answer": "무엇",
+              "is_correct": true,
+              "time_taken_ms": 10378
+            },
+            {
+              "word_id": 142,
+              "stage": "TYPING",
+              "answer": "코끼리",
+              "is_correct": true,
+              "time_taken_ms": 7616
+            },
+            {
+              "word_id": 229,
+              "stage": "TYPING",
+              "answer": "남자",
+              "is_correct": true,
+              "time_taken_ms": 6261
+            },
+            {
+              "word_id": 17,
+              "stage": "TYPING",
+              "answer": "아기",
+              "is_correct": true,
+              "time_taken_ms": 5816
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "fb40ad29-1865-4f32-a90e-df3ed74d7bed",
+        "joined_at": "2025-07-27T11:37:28.548485",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 10,
+          "typing_correct": 2,
+          "total_time_ms": 201161,
+          "answers": [
+            {
+              "word_id": 163,
+              "stage": "MCQ",
+              "answer": "Chiroyli",
+              "is_correct": true,
+              "time_taken_ms": 2901
+            },
+            {
+              "word_id": 53,
+              "stage": "MCQ",
+              "answer": "Ulamoq, birlashtirmoq",
+              "is_correct": true,
+              "time_taken_ms": 3630
+            },
+            {
+              "word_id": 15,
+              "stage": "MCQ",
+              "answer": "Shim",
+              "is_correct": true,
+              "time_taken_ms": 3653
+            },
+            {
+              "word_id": 197,
+              "stage": "MCQ",
+              "answer": "Parta",
+              "is_correct": true,
+              "time_taken_ms": 2625
+            },
+            {
+              "word_id": 135,
+              "stage": "MCQ",
+              "answer": "Bu yer",
+              "is_correct": true,
+              "time_taken_ms": 2132
+            },
+            {
+              "word_id": 274,
+              "stage": "MCQ",
+              "answer": "Haqida",
+              "is_correct": true,
+              "time_taken_ms": 2064
+            },
+            {
+              "word_id": 29,
+              "stage": "MCQ",
+              "answer": "Nima",
+              "is_correct": true,
+              "time_taken_ms": 2373
+            },
+            {
+              "word_id": 142,
+              "stage": "MCQ",
+              "answer": "Fil",
+              "is_correct": true,
+              "time_taken_ms": 3385
+            },
+            {
+              "word_id": 229,
+              "stage": "MCQ",
+              "answer": "Erkak",
+              "is_correct": true,
+              "time_taken_ms": 2375
+            },
+            {
+              "word_id": 17,
+              "stage": "MCQ",
+              "answer": "Chaqaloq (1-3 yoshli atrofida)",
+              "is_correct": true,
+              "time_taken_ms": 6346
+            },
+            {
+              "word_id": 163,
+              "stage": "TYPING",
+              "answer": "예쁘다",
+              "is_correct": true,
+              "time_taken_ms": 27264
+            },
+            {
+              "word_id": 53,
+              "stage": "TYPING",
+              "answer": "연ㄱ",
+              "is_correct": false,
+              "time_taken_ms": 57749
+            },
+            {
+              "word_id": 15,
+              "stage": "TYPING",
+              "answer": "바지",
+              "is_correct": true,
+              "time_taken_ms": 9255
+            },
+            {
+              "word_id": 197,
+              "stage": "TYPING",
+              "answer": "ㅡ",
+              "is_correct": false,
+              "time_taken_ms": 4805
+            },
+            {
+              "word_id": 135,
+              "stage": "TYPING",
+              "answer": "셋",
+              "is_correct": false,
+              "time_taken_ms": 6370
+            },
+            {
+              "word_id": 274,
+              "stage": "TYPING",
+              "answer": "여",
+              "is_correct": false,
+              "time_taken_ms": 6973
+            },
+            {
+              "word_id": 29,
+              "stage": "TYPING",
+              "answer": "ㅁ",
+              "is_correct": false,
+              "time_taken_ms": 4075
+            },
+            {
+              "word_id": 142,
+              "stage": "TYPING",
+              "answer": "ㅇ",
+              "is_correct": false,
+              "time_taken_ms": 4574
+            },
+            {
+              "word_id": 229,
+              "stage": "TYPING",
+              "answer": "ㅎ",
+              "is_correct": false,
+              "time_taken_ms": 23036
+            },
+            {
+              "word_id": 17,
+              "stage": "TYPING",
+              "answer": "ㅎ",
+              "is_correct": false,
+              "time_taken_ms": 5304
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "0b04bb15-adb5-4aca-8f06-68fd0961cf54",
+        "joined_at": "2025-07-27T11:38:08.982047",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 9,
+          "typing_correct": 8,
+          "total_time_ms": 324960,
+          "answers": [
+            {
+              "word_id": 163,
+              "stage": "MCQ",
+              "answer": "Chiroyli",
+              "is_correct": true,
+              "time_taken_ms": 3477
+            },
+            {
+              "word_id": 53,
+              "stage": "MCQ",
+              "answer": "Ulamoq, birlashtirmoq",
+              "is_correct": true,
+              "time_taken_ms": 4201
+            },
+            {
+              "word_id": 15,
+              "stage": "MCQ",
+              "answer": "Shim",
+              "is_correct": true,
+              "time_taken_ms": 48238
+            },
+            {
+              "word_id": 197,
+              "stage": "MCQ",
+              "answer": "Parta",
+              "is_correct": true,
+              "time_taken_ms": 2105
+            },
+            {
+              "word_id": 135,
+              "stage": "MCQ",
+              "answer": "Bu yer",
+              "is_correct": true,
+              "time_taken_ms": 3480
+            },
+            {
+              "word_id": 274,
+              "stage": "MCQ",
+              "answer": "Tekshirmoq",
+              "is_correct": false,
+              "time_taken_ms": 4726
+            },
+            {
+              "word_id": 29,
+              "stage": "MCQ",
+              "answer": "Nima",
+              "is_correct": true,
+              "time_taken_ms": 8340
+            },
+            {
+              "word_id": 142,
+              "stage": "MCQ",
+              "answer": "Fil",
+              "is_correct": true,
+              "time_taken_ms": 3620
+            },
+            {
+              "word_id": 229,
+              "stage": "MCQ",
+              "answer": "Erkak",
+              "is_correct": true,
+              "time_taken_ms": 2566
+            },
+            {
+              "word_id": 17,
+              "stage": "MCQ",
+              "answer": "Chaqaloq (1-3 yoshli atrofida)",
+              "is_correct": true,
+              "time_taken_ms": 6266
+            },
+            {
+              "word_id": 163,
+              "stage": "TYPING",
+              "answer": "예쁘다",
+              "is_correct": true,
+              "time_taken_ms": 37528
+            },
+            {
+              "word_id": 53,
+              "stage": "TYPING",
+              "answer": "연결하다",
+              "is_correct": true,
+              "time_taken_ms": 21524
+            },
+            {
+              "word_id": 15,
+              "stage": "TYPING",
+              "answer": "바지",
+              "is_correct": true,
+              "time_taken_ms": 8622
+            },
+            {
+              "word_id": 197,
+              "stage": "TYPING",
+              "answer": "책상",
+              "is_correct": true,
+              "time_taken_ms": 42558
+            },
+            {
+              "word_id": 135,
+              "stage": "TYPING",
+              "answer": "여기",
+              "is_correct": true,
+              "time_taken_ms": 7389
+            },
+            {
+              "word_id": 274,
+              "stage": "TYPING",
+              "answer": "에대한",
+              "is_correct": false,
+              "time_taken_ms": 36349
+            },
+            {
+              "word_id": 29,
+              "stage": "TYPING",
+              "answer": "무엇",
+              "is_correct": true,
+              "time_taken_ms": 20640
+            },
+            {
+              "word_id": 142,
+              "stage": "TYPING",
+              "answer": "코끼가",
+              "is_correct": false,
+              "time_taken_ms": 23174
+            },
+            {
+              "word_id": 229,
+              "stage": "TYPING",
+              "answer": "남자",
+              "is_correct": true,
+              "time_taken_ms": 8519
+            },
+            {
+              "word_id": 17,
+              "stage": "TYPING",
+              "answer": "아기",
+              "is_correct": true,
+              "time_taken_ms": 11148
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "ae4c9fc6-0a4c-435c-a17b-a73b918de16d",
+        "joined_at": "2025-07-27T11:38:12.922182",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 9,
+          "typing_correct": 0,
+          "total_time_ms": 69679,
+          "answers": [
+            {
+              "word_id": 163,
+              "stage": "MCQ",
+              "answer": "Chiroyli",
+              "is_correct": true,
+              "time_taken_ms": 3708
+            },
+            {
+              "word_id": 53,
+              "stage": "MCQ",
+              "answer": "Ulamoq, birlashtirmoq",
+              "is_correct": true,
+              "time_taken_ms": 2116
+            },
+            {
+              "word_id": 15,
+              "stage": "MCQ",
+              "answer": "Tufli",
+              "is_correct": false,
+              "time_taken_ms": 3724
+            },
+            {
+              "word_id": 197,
+              "stage": "MCQ",
+              "answer": "Parta",
+              "is_correct": true,
+              "time_taken_ms": 3679
+            },
+            {
+              "word_id": 135,
+              "stage": "MCQ",
+              "answer": "Bu yer",
+              "is_correct": true,
+              "time_taken_ms": 1471
+            },
+            {
+              "word_id": 274,
+              "stage": "MCQ",
+              "answer": "Haqida",
+              "is_correct": true,
+              "time_taken_ms": 1755
+            },
+            {
+              "word_id": 29,
+              "stage": "MCQ",
+              "answer": "Nima",
+              "is_correct": true,
+              "time_taken_ms": 1502
+            },
+            {
+              "word_id": 142,
+              "stage": "MCQ",
+              "answer": "Fil",
+              "is_correct": true,
+              "time_taken_ms": 1799
+            },
+            {
+              "word_id": 229,
+              "stage": "MCQ",
+              "answer": "Erkak",
+              "is_correct": true,
+              "time_taken_ms": 3301
+            },
+            {
+              "word_id": 17,
+              "stage": "MCQ",
+              "answer": "Chaqaloq (1-3 yoshli atrofida)",
+              "is_correct": true,
+              "time_taken_ms": 2222
+            },
+            {
+              "word_id": 163,
+              "stage": "TYPING",
+              "answer": "B",
+              "is_correct": false,
+              "time_taken_ms": 4011
+            },
+            {
+              "word_id": 53,
+              "stage": "TYPING",
+              "answer": "B",
+              "is_correct": false,
+              "time_taken_ms": 2163
+            },
+            {
+              "word_id": 15,
+              "stage": "TYPING",
+              "answer": "B",
+              "is_correct": false,
+              "time_taken_ms": 2356
+            },
+            {
+              "word_id": 197,
+              "stage": "TYPING",
+              "answer": "D",
+              "is_correct": false,
+              "time_taken_ms": 2380
+            },
+            {
+              "word_id": 135,
+              "stage": "TYPING",
+              "answer": "G",
+              "is_correct": false,
+              "time_taken_ms": 2279
+            },
+            {
+              "word_id": 274,
+              "stage": "TYPING",
+              "answer": "X",
+              "is_correct": false,
+              "time_taken_ms": 2617
+            },
+            {
+              "word_id": 29,
+              "stage": "TYPING",
+              "answer": "S",
+              "is_correct": false,
+              "time_taken_ms": 2186
+            },
+            {
+              "word_id": 142,
+              "stage": "TYPING",
+              "answer": "K",
+              "is_correct": false,
+              "time_taken_ms": 1996
+            },
+            {
+              "word_id": 229,
+              "stage": "TYPING",
+              "answer": "F",
+              "is_correct": false,
+              "time_taken_ms": 1979
+            },
+            {
+              "word_id": 17,
+              "stage": "TYPING",
+              "answer": "V",
+              "is_correct": false,
+              "time_taken_ms": 2200
+            }
+          ]
+        }
+      },
+      {
+        "user_id": "1be2e710-192e-46f6-bfbb-0836ca35c131",
+        "joined_at": "2025-07-27T11:40:29.998057",
+        "status": "finished",
+        "results": {
+          "mcq_correct": 10,
+          "typing_correct": 10,
+          "total_time_ms": 164771,
+          "answers": [
+            {
+              "word_id": 163,
+              "stage": "MCQ",
+              "answer": "Chiroyli",
+              "is_correct": true,
+              "time_taken_ms": 4107
+            },
+            {
+              "word_id": 53,
+              "stage": "MCQ",
+              "answer": "Ulamoq, birlashtirmoq",
+              "is_correct": true,
+              "time_taken_ms": 3331
+            },
+            {
+              "word_id": 15,
+              "stage": "MCQ",
+              "answer": "Shim",
+              "is_correct": true,
+              "time_taken_ms": 9230
+            },
+            {
+              "word_id": 197,
+              "stage": "MCQ",
+              "answer": "Parta",
+              "is_correct": true,
+              "time_taken_ms": 2824
+            },
+            {
+              "word_id": 135,
+              "stage": "MCQ",
+              "answer": "Bu yer",
+              "is_correct": true,
+              "time_taken_ms": 8041
+            },
+            {
+              "word_id": 274,
+              "stage": "MCQ",
+              "answer": "Haqida",
+              "is_correct": true,
+              "time_taken_ms": 3504
+            },
+            {
+              "word_id": 29,
+              "stage": "MCQ",
+              "answer": "Nima",
+              "is_correct": true,
+              "time_taken_ms": 4009
+            },
+            {
+              "word_id": 142,
+              "stage": "MCQ",
+              "answer": "Fil",
+              "is_correct": true,
+              "time_taken_ms": 9592
+            },
+            {
+              "word_id": 229,
+              "stage": "MCQ",
+              "answer": "Erkak",
+              "is_correct": true,
+              "time_taken_ms": 3399
+            },
+            {
+              "word_id": 17,
+              "stage": "MCQ",
+              "answer": "Chaqaloq (1-3 yoshli atrofida)",
+              "is_correct": true,
+              "time_taken_ms": 4956
+            },
+            {
+              "word_id": 163,
+              "stage": "TYPING",
+              "answer": "예쁘다",
+              "is_correct": true,
+              "time_taken_ms": 10702
+            },
+            {
+              "word_id": 53,
+              "stage": "TYPING",
+              "answer": "연결하다",
+              "is_correct": true,
+              "time_taken_ms": 13608
+            },
+            {
+              "word_id": 15,
+              "stage": "TYPING",
+              "answer": "바지",
+              "is_correct": true,
+              "time_taken_ms": 6760
+            },
+            {
+              "word_id": 197,
+              "stage": "TYPING",
+              "answer": "책상",
+              "is_correct": true,
+              "time_taken_ms": 6612
+            },
+            {
+              "word_id": 135,
+              "stage": "TYPING",
+              "answer": "여기",
+              "is_correct": true,
+              "time_taken_ms": 7867
+            },
+            {
+              "word_id": 274,
+              "stage": "TYPING",
+              "answer": "에 대한",
+              "is_correct": true,
+              "time_taken_ms": 11333
+            },
+            {
+              "word_id": 29,
+              "stage": "TYPING",
+              "answer": "무엇",
+              "is_correct": true,
+              "time_taken_ms": 8580
+            },
+            {
+              "word_id": 142,
+              "stage": "TYPING",
+              "answer": "코끼리",
+              "is_correct": true,
+              "time_taken_ms": 10499
+            },
+            {
+              "word_id": 229,
+              "stage": "TYPING",
+              "answer": "남자",
+              "is_correct": true,
+              "time_taken_ms": 6047
+            },
+            {
+              "word_id": 17,
+              "stage": "TYPING",
+              "answer": "아기",
+              "is_correct": true,
+              "time_taken_ms": 6878
+            }
+          ]
+        }
+      }
+    ],
+    "created_at": "2025-07-27T11:34:32.032592",
+    "started_at": "2025-07-27T11:41:04.180344",
+    "finished_at": "2025-07-27T11:50:46.980851"
+  }
+]
